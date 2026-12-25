@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "0.10.116",
-  "apkUrl": "https://raw.githubusercontent.com/srvicente95/PokeIdle-AutoFarm-Releases/main/apks/PokeIdle-AutoFarm-0.10.116-release.apk",
-  "sha256": "f03293db23f08f66185f3b5dc70c790377d44d3826b85b8aec775193edfd7801",
-  "releaseNotes": "Sincroniza capturas confirmadas com a Pokédex e preserva o registro local."
+  "versionCode": 127,
+  "versionName": "0.10.117",
+  "apkUrl": "https://raw.githubusercontent.com/srvicente95/PokeIdle-AutoFarm-Releases/main/apks/PokeIdle-AutoFarm-0.10.117-release.apk",
+  "sha256": "940020a7a3799d43aec290327647ee75e32d69fdb4c35382afbd6a8b7f169aa8",
+  "releaseNotes": "Nova versão do PokeIdle AutoFarm."
 }
