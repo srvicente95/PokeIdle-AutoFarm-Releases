@@ -1,7 +1,7 @@
 {
-  "versionCode": 109,
-  "versionName": "0.10.99",
-  "apkUrl": "https://raw.githubusercontent.com/srvicente95/PokeIdle-AutoFarm-Releases/main/apks/PokeIdle-AutoFarm-0.10.99-release.apk",
-  "sha256": "86e0f7c1e85fb4fdb52a197958c3390bc1cdabe374c3a5ed015380d56a4abbf8",
+  "versionCode": 110,
+  "versionName": "0.10.100",
+  "apkUrl": "https://raw.githubusercontent.com/srvicente95/PokeIdle-AutoFarm-Releases/main/apks/PokeIdle-AutoFarm-0.10.100-release.apk",
+  "sha256": "4fdba60ecf017d93c065b4d4b319b3edb152543dbfa39ed18e63a5f2b020a182",
   "releaseNotes": "Nova versão do PokeIdle AutoFarm."
 }
