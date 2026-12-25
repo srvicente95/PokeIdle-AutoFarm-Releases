@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "0.10.121",
-  "apkUrl": "https://raw.githubusercontent.com/srvicente95/PokeIdle-AutoFarm-Releases/main/apks/PokeIdle-AutoFarm-0.10.121-release.apk",
-  "sha256": "e70b841a21b9c2d79dfb87b57418d1317e4de1e162efff0a1f239d19d6336a28",
-  "releaseNotes": "Conferência automática entre Pokémon capturados e pendentes."
+  "versionCode": 132,
+  "versionName": "0.10.122",
+  "apkUrl": "https://raw.githubusercontent.com/srvicente95/PokeIdle-AutoFarm-Releases/main/apks/PokeIdle-AutoFarm-0.10.122-release.apk",
+  "sha256": "1654991d39ee6d4eaf9794386b93a9d5334d45baa2054f01be5dc3eda8be8336",
+  "releaseNotes": "Nova versão do PokeIdle AutoFarm."
 }
