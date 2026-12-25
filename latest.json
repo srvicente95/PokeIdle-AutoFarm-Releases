@@ -2,6 +2,6 @@
   "versionCode": 128,
   "versionName": "0.10.118",
   "apkUrl": "https://raw.githubusercontent.com/srvicente95/PokeIdle-AutoFarm-Releases/main/apks/PokeIdle-AutoFarm-0.10.118-release.apk",
-  "sha256": "bc8c387a6c09b96bb1114bef4537c19af69e89112e6762aca4177bd24ab8c591",
-  "releaseNotes": "Lista de capturados da Pokédex reduzida para cinco nomes; total de capturas preservado."
+  "sha256": "b6580998d10e48ac1599f5887c68f099cc3a7a422aa48024d58f2c2703c416c1",
+  "releaseNotes": "Nova versão do PokeIdle AutoFarm."
 }
